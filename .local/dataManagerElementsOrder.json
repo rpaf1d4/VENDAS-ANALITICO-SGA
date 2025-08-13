@@ -1,0 +1,86 @@
+{
+  "Workflows": [
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "_Pasta&Sequence_564",
+        "_Onedrive&Sequence_564",
+        "mensagemError&Sequence_564",
+        "execucaoError&Sequence_564",
+        "_EmailTo&Sequence_564",
+        "_EmailProject&Sequence_564",
+        "_emailAssunto&Sequence_564",
+        "_PeriodoAnoAtual&Sequence_564",
+        "_PeriodoMesAnterior&Sequence_564",
+        "_PeriodoMesAtual&Sequence_564",
+        "_StartTimer&Sequence_564",
+        "listCod&Sequence_564",
+        "pathUser&Sequence_564",
+        "localWorkSheet&Sequence_564",
+        "__FilialDomFeliciano&Sequence_564",
+        "__FilialMatriz&Sequence_564",
+        "__FilialPantano&Sequence_564",
+        "__FilialMudador&Sequence_564",
+        "_EndTimer&Sequence_565",
+        "__tempoExecucao&Sequence_565",
+        "__tempoFormatado&Sequence_565",
+        "__FilialFidagran&Sequence_564",
+        "__FilialCanoas&Sequence_564",
+        "pathUserSGA&Sequence_564",
+        "_EndTimer&Sequence_74",
+        "__tempoExecucao&Sequence_74",
+        "__tempoFormatado&Sequence_74",
+        "lockUSER&Sequence_7",
+        "lockPASS&Sequence_7"
+      ],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "MainProcess.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "CaminhoTemporario&Sequence_55",
+        "varAnoMesAno&Flowchart_1",
+        "varStartDateAno&Flowchart_1",
+        "varEndDateAno&Flowchart_1",
+        "__FinalAno&Sequence_51",
+        "__InicioAno&Sequence_51",
+        "varEndDateAtual&Flowchart_1",
+        "varStartDateAtual&Flowchart_1",
+        "varStartDateAnterior&Flowchart_1",
+        "varEndDateAnterior&Flowchart_1",
+        "__Hoje&Flowchart_1",
+        "varAnoMesAtual&Flowchart_1",
+        "varAnoMesAnterior&Flowchart_1",
+        "__InicioMesAtual&Sequence_2",
+        "__FinalMesAtual&Sequence_2",
+        "CaminhoTemporario&Sequence_3",
+        "varLastMonth&Sequence_4",
+        "__FinalMesAnterior&Sequence_4",
+        "__InicioMesAnterior&Sequence_4",
+        "CaminhoTemporario&Sequence_5"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_PathUserSga",
+        "in_ListCod",
+        "in_localWorkSheet",
+        "Out_PeriodoMesAtual",
+        "Out_PeriodoMesAnterior",
+        "Out_PeriodoAnoAtual"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    }
+  ]
+}
